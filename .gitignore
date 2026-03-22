@@ -1,0 +1,19 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local video inputs
+*.MOV
+*.mov
+*.MP4
+*.mp4
+
+# Generated analysis artifacts
+*.csv
+fit_guide*.md
+annotated_output*.mp4
+output_*.mp4
+
+# Optional debug outputs
+debug_frames/
